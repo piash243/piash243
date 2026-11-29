@@ -53,3 +53,68 @@ flowchart TD
     style C fill:#065f46,stroke:#34d399,color:#fff
     style D fill:#312e81,stroke:#818cf8,color:#fff
     style E fill:#4c1d95,stroke:#a78bfa,color:#fff
+---
+
+### About Me & Engineering Profile
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/ABOUT_ME-Full--Stack_Web_Designer_%26_Systems_Engineer-1D4ED8?style=for-the-badge" alt="About Me" />
+        <img src="https://img.shields.io/badge/SPECIALTY-Multi--Tenant_SaaS_%26_Desktop_Automation-059669?style=for-the-badge" alt="Specialty" />
+        <img src="https://img.shields.io/badge/COLLABORATION-US_%26_Global_Async--Ready-7C3AED?style=for-the-badge" alt="Collaboration" />
+      </p>
+      <p>
+        Hi, I'm <b>Piash Biswas</b> — a <b>Full-Stack Web Designer, Web Developer, and Desktop Systems Engineer</b> building fast, scalable, and visually refined digital products. I engineer complete end-to-end systems—from bright, user-friendly interfaces to multi-tenant backends and automated CI/CD deployment workflows.
+      </p>
+      <ul>
+        <li><img src="https://img.shields.io/badge/PRODUCT_CRAFT-2563EB?style=flat-square" alt="Craft" /> <b>Design + Engineering Synergy:</b> Clean, colorful, clutter-free interfaces built for speed and conversion.</li>
+        <li><img src="https://img.shields.io/badge/SYSTEM_RELIABILITY-059669?style=flat-square" alt="Reliability" /> <b>Production-Grade Architecture:</b> Multi-tenant isolation, SHA-256 delta sync, and OS-level credential protection.</li>
+        <li><img src="https://img.shields.io/badge/TRANSPARENT_DELIVERY-D97706?style=flat-square" alt="Delivery" /> <b>Structured Async Workflow:</b> Smooth collaboration with US and international clients using clear specs and visual previews.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+---
+
+### Engineering & Product Guidance for Clients & Founders
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/TIP_01-Never_Deploy_Blindly_to_Production-DC2626?style=for-the-badge" alt="Tip 1" />
+      </p>
+      <p>
+        <b>Always Verify on a Staging Preview First:</b> Even a small CSS or API change can break mobile checkout flows. Always check <code>Before vs. After</code> staging previews and keep instant rollback snapshots ready.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/TIP_02-Isolate_Multi--Client_&_Multi--Domain_Apps-2563EB?style=for-the-badge" alt="Tip 2" />
+      </p>
+      <p>
+        <b>Protect Shared Hosting Roots:</b> When running multiple landing pages or SaaS tenants on one server, strict directory isolation and fail-closed <code>.htaccess</code> rules stop one site from overwriting another.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/TIP_03-Design_for_Clarity_&_Conversion_Speed-059669?style=for-the-badge" alt="Tip 3" />
+      </p>
+      <p>
+        <b>Clean UI Beats Visual Clutter:</b> US users decide whether to trust a site within seconds. Bright, well-spaced layouts and fast page transitions outperform heavy, cluttered templates.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/TIP_04-Zero_Plaintext_Secrets_in_Codebases-7C3AED?style=for-the-badge" alt="Tip 4" />
+      </p>
+      <p>
+        <b>Lock API Keys & Hosting Credentials Properly:</b> Never leave raw passwords or tokens in shared folders. Use OS-level vaults and scoped permissions from day one.
+      </p>
+    </td>
+  </tr>
+</table>
