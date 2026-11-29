@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/piash243">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=1000&color=2563EB&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Piash+Biswas+%E2%80%94+Full-Stack+%26+Systems+Engineer;Building+Multi-Tenant+SaaS+%26+Desktop+DevOps+Tools;Rust+%E2%80%A2+Tauri+v2+%E2%80%A2+React+19+%E2%80%A2+Next.js+%E2%80%A2+Laravel" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3200&pause=1000&color=2563EB&center=true&vCenter=true&width=820&lines=Hi%2C+I'm+Piash+Biswas+%E2%80%94+Full-Stack+%26+Systems+Engineer;Building+Multi-Tenant+SaaS+%26+Desktop+DevOps+Tools;Rust+%E2%80%A2+Tauri+v2+%E2%80%A2+React+19+%E2%80%A2+Next.js+%E2%80%A2+Laravel" alt="Typing SVG" />
   </a>
 
   <p>
@@ -19,7 +19,9 @@
 <table>
   <tr>
     <td width="55%" valign="top">
-      <h4>Universal CI/CD Manager (v0.5.0)</h4>
+      <h4>
+        <img src="https://img.shields.io/badge/v0.5.0_PRODUCTION-Universal_CI%2FCD_Manager-1D4ED8?style=flat-square" alt="v0.5.0" />
+      </h4>
       <p>
         A high-speed native Windows desktop DevOps platform engineered with <b>Rust, Tauri v2, React 19, TypeScript & SQLite</b> that turns multi-client deployment into a safe, 1-click automated pipeline.
       </p>
@@ -36,7 +38,9 @@
       </p>
     </td>
     <td width="45%" valign="top">
-      <h4>How It Automates Delivery</h4>
+      <h4>
+        <img src="https://img.shields.io/badge/PIPELINE_FLOW-Automated_Delivery-059669?style=flat-square" alt="Pipeline Flow" />
+      </h4>
 
 ```mermaid
 flowchart TD
