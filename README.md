@@ -1,29 +1,51 @@
-# Hi, I'm Piash Biswas — Full-Stack Web & Desktop Systems Engineer
+<div align="center">
+  <a href="https://github.com/piash243">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=1000&color=2563EB&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Piash+Biswas+%E2%80%94+Full-Stack+%26+Systems+Engineer;Building+Multi-Tenant+SaaS+%26+Desktop+DevOps+Tools;Rust+%E2%80%A2+Tauri+v2+%E2%80%A2+React+19+%E2%80%A2+Next.js+%E2%80%A2+Laravel" alt="Typing SVG" />
+  </a>
 
-[![Rust](https://img.shields.io/badge/Rust-Tauri%20v2-000000?style=for-the-badge&logo=rust&logoColor=white)](#)
-[![React](https://img.shields.io/badge/React%2019-TypeScript-2563EB?style=for-the-badge&logo=react&logoColor=white)](#)
-[![Next.js](https://img.shields.io/badge/Next.js-Full%20Stack-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=white)](#)
-[![Laravel](https://img.shields.io/badge/Laravel-PHP-EF4444?style=for-the-badge&logo=laravel&logoColor=white)](#)
-
-I build **multi-tenant SaaS platforms, custom web applications, and native desktop DevOps tools** engineered for speed, reliability, and clean production delivery for US and international clients.
-
----
-
-### Flagship Engineering Project
-- **[Universal CI/CD Manager (Architecture & Showcase)](https://github.com/piash243/universal-cicd-manager-showcase)**  
-  Native Windows desktop automation platform built with **Rust, Tauri v2, React 19, TypeScript & SQLite** — featuring **SHA-256 incremental delta deployments**, side-by-side **Before vs. After live QA previews**, **1-click rollback**, and **fail-closed multi-tenant hosting isolation** across cPanel, Hostinger, Cloudways, and Linux VPS.
-
----
-
-### What I Deliver for Clients & Teams
-- **End-to-End Web & Multi-Tenant Platforms:** Scalable web apps, custom landing-page systems, and conversion-focused storefronts built with Next.js, React, TypeScript, and Laravel.
-- **Automated Deployment & Release Workflows:** Fast incremental updates, safe staging-to-production checks, and zero-drama rollbacks.
-- **Clean, Maintainable Engineering:** Structured codebases, clear documentation, and reliable asynchronous collaboration.
+  <p>
+    <a href="https://github.com/piash243/universal-cicd-manager-showcase">
+      <img src="https://img.shields.io/badge/Flagship_Product-Universal_CI%2FCD_Manager-2563EB?style=for-the-badge&logo=githubactions&logoColor=white" alt="Flagship Product" />
+    </a>
+    <img src="https://img.shields.io/badge/Architecture-Multi--Tenant_SaaS_%26_Desktop-10B981?style=for-the-badge&logo=tauri&logoColor=white" alt="Architecture" />
+    <img src="https://img.shields.io/badge/Focus-US_%26_Global_Engineering-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Focus" />
+  </p>
+</div>
 
 ---
 
-### Core Stack
-- **Frontend:** React 19, Next.js, TypeScript, Tailwind CSS
-- **Desktop & Backend:** Rust, Tauri v2, Laravel (PHP), Node.js
-- **Data & Security:** SQLite, MySQL, PostgreSQL, Windows DPAPI, OAuth 2.0
-- **Infrastructure & CI/CD:** GitHub Workflows, cPanel UAPI, Linux VPS, Automated Deployments
+### Flagship Engineering Spotlight
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <h4>Universal CI/CD Manager (v0.5.0)</h4>
+      <p>
+        A high-speed native Windows desktop DevOps platform engineered with <b>Rust, Tauri v2, React 19, TypeScript & SQLite</b> that turns multi-client deployment into a safe, 1-click automated pipeline.
+      </p>
+      <ul>
+        <li><b>SHA-256 Delta Engine:</b> Transfers only modified files (~85% faster releases).</li>
+        <li><b>Preview & Compare Studio:</b> Side-by-side <code>main</code> vs. <code>preview</code> live visual QA.</li>
+        <li><b>Fail-Closed Root Guard:</b> Zero cross-client overwrites on shared <code>public_html</code>.</li>
+        <li><b>Enterprise Vault:</b> Hardware-backed Windows <code>DPAPI</code> credential encryption.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/piash243/universal-cicd-manager-showcase">
+          <img src="https://img.shields.io/badge/Explore_Architecture_%26_Showcase-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore Showcase" />
+        </a>
+      </p>
+    </td>
+    <td width="45%" valign="top">
+      <h4>How It Automates Delivery</h4>
+
+```mermaid
+flowchart TD
+    A[Local / Git Preview] -->|Visual Diff QA| B(Preview & Compare Studio)
+    B -->|SHA-256 Hash Check| C{Delta Engine}
+    C -->|Only Changed Files| D[cPanel / VPS / Hosting]
+    C -->|Snapshot Backup| E[1-Click Instant Rollback]
+    style A fill:#1e293b,stroke:#3b82f6,color:#fff
+    style B fill:#1e3a8a,stroke:#60a5fa,color:#fff
+    style C fill:#065f46,stroke:#34d399,color:#fff
+    style D fill:#312e81,stroke:#818cf8,color:#fff
+    style E fill:#4c1d95,stroke:#a78bfa,color:#fff
