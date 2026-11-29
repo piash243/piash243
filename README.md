@@ -1,148 +1,119 @@
 <div align="center">
-  <a href="https://github.com/piash243">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3200&pause=1000&color=2563EB&center=true&vCenter=true&width=820&lines=Hi%2C+I'm+Piash+Biswas+%E2%80%94+Full-Stack+%26+Systems+Engineer;Building+Multi-Tenant+SaaS+%26+Desktop+DevOps+Tools;Rust+%E2%80%A2+Tauri+v2+%E2%80%A2+React+19+%E2%80%A2+Next.js+%E2%80%A2+Laravel" alt="Piash Biswas — Full-Stack Web Designer, Developer & Desktop Systems Engineer" />
-  </a>
 
-  <p>
-    🔵 <b>Flagship:</b> <a href="https://github.com/piash243/universal-cicd-manager-showcase">Universal CI/CD Manager</a> &nbsp;|&nbsp;
-    🟢 <b>Focus:</b> Multi-Tenant SaaS &amp; Desktop DevOps &nbsp;|&nbsp;
-    🟣 <b>Region:</b> US &amp; Global Remote
-  </p>
+# Piash Biswas
+### Full-Stack Web Developer &amp; CI/CD Engineer
+
+🔵 **Core:** Modern Web Apps, Backend Systems &amp; CI/CD Pipelines &nbsp;|&nbsp;
+🟢 **Flagship:** [Universal CI/CD Manager](https://github.com/piash243/universal-cicd-manager-showcase) &nbsp;|&nbsp;
+🟣 **Clients:** Businesses, Startups &amp; Global Remote Teams
+
+<p>
+  <code>React.js</code> &nbsp; <code>Next.js</code> &nbsp; <code>TypeScript</code> &nbsp; <code>Laravel &amp; PHP</code> &nbsp; <code>MySQL &amp; SQLite</code> &nbsp; <code>Rust &amp; Tauri v2</code> &nbsp; <code>Docker &amp; CI/CD</code>
+</p>
+
 </div>
 
 ---
 
-### Flagship Engineering Spotlight
-
-<table>
-  <tr>
-    <td width="54%" valign="top">
-      <h4>🔵 <code>v0.5.0 PRODUCTION</code> • Universal CI/CD Manager</h4>
-      <p>
-        A high-speed native Windows desktop DevOps platform engineered with <b>Rust, Tauri v2, React 19, TypeScript &amp; SQLite</b> that turns multi-client deployment into a safe, 1-click automated pipeline.
-      </p>
-      <ul>
-        <li>⚡ <b>SHA-256 Delta Engine:</b> Transfers only modified files (~85% faster releases).</li>
-        <li>🔍 <b>Preview &amp; Compare Studio:</b> Side-by-side <code>main</code> vs. <code>preview</code> live visual QA.</li>
-        <li>🛡️ <b>Fail-Closed Root Guard:</b> Zero cross-client overwrites on shared <code>public_html</code>.</li>
-        <li>🔐 <b>Enterprise Vault:</b> Hardware-backed Windows <code>DPAPI</code> credential encryption.</li>
-      </ul>
-      <p>
-        👉 <b><a href="https://github.com/piash243/universal-cicd-manager-showcase">Explore Architecture &amp; Showcase →</a></b>
-      </p>
-    </td>
-    <td width="46%" valign="top">
-      <h4>🟢 <code>CI/CD ARCHITECTURE</code> • Automated Release Pipeline</h4>
-      <p>
-        <code>[1] Local / Git Preview</code><br/>
-        &nbsp;&nbsp;&nbsp;&nbsp;⬇️ <b>Visual Diff &amp; Pre-Merge Guard</b><br/>
-        <code>[2] Preview &amp; Compare Studio</code><br/>
-        &nbsp;&nbsp;&nbsp;&nbsp;⬇️ <b>SHA-256 File Hashing</b><br/>
-        <code>[3] Incremental Delta Engine</code><br/>
-        &nbsp;&nbsp;&nbsp;&nbsp;⬇️ <b>Isolated Root &amp; .htaccess Routing</b><br/>
-        <code>[4] cPanel / Hostinger / VPS</code> &nbsp;↔️&nbsp; <code>1-Click Rollback</code>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-### Core Expertise &amp; What I Build
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🔵 01 • Full-Stack Web &amp; SaaS Engineering</h4>
-      <p>
-        End-to-end custom web applications, multi-tenant platforms supporting <b>100+ isolated client domains</b>, and high-converting e-commerce storefronts built with <b>Next.js, React 19, TypeScript &amp; Laravel</b>.
-      </p>
-      <p>
-        <code>Custom Dashboards</code> • <code>Multi-Tenant Routing</code> • <code>REST &amp; GraphQL APIs</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🟢 02 • Desktop Systems &amp; DevOps Tools</h4>
-      <p>
-        High-performance native desktop utilities, 1-click CI/CD deployment orchestrators, SHA-256 delta sync engines, and automated <code>.htaccess</code> isolation powered by <b>Rust &amp; Tauri v2</b>.
-      </p>
-      <p>
-        <code>CI/CD Pipelines</code> • <code>cPanel &amp; VPS Automation</code> • <code>Zero-Downtime Rollbacks</code>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🟣 03 • UI/UX Design &amp; Interactive Systems</h4>
-      <p>
-        Clean, bright, responsive interfaces engineered for clarity and speed—from executive analytics control planes to pixel-accurate marketing landing pages and live preview studios.
-      </p>
-      <p>
-        <code>Design Systems</code> • <code>Tailwind CSS</code> • <code>Responsive &amp; Mobile-First</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🟠 04 • Security, Cloud &amp; Growth Integrations</h4>
-      <p>
-        Zero-plaintext credential storage with <b>Windows DPAPI</b>, OAuth 2.0 cloud integrations (GitHub &amp; Google Drive), and server-side conversion tracking (Meta CAPI &amp; Pixel automation).
-      </p>
-      <p>
-        <code>Encrypted Vaults</code> • <code>OAuth 2.0</code> • <code>Server-Side Analytics</code>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-### Technology Arsenal
-
-<table>
-  <tr>
-    <td width="28%">🔵 <b>Frontend &amp; UI</b></td>
-    <td width="72%">
-      <code>React 19</code> &nbsp; <code>Next.js</code> &nbsp; <code>TypeScript</code> &nbsp; <code>Tailwind CSS</code>
-    </td>
-  </tr>
-  <tr>
-    <td>🟢 <b>Desktop &amp; Backend</b></td>
-    <td>
-      <code>Rust</code> &nbsp; <code>Tauri v2</code> &nbsp; <code>Laravel</code> &nbsp; <code>Node.js</code>
-    </td>
-  </tr>
-  <tr>
-    <td>🟣 <b>Data &amp; Security</b></td>
-    <td>
-      <code>SQLite</code> &nbsp; <code>MySQL</code> &nbsp; <code>Windows DPAPI</code> &nbsp; <code>OAuth 2.0</code>
-    </td>
-  </tr>
-  <tr>
-    <td>🟠 <b>DevOps &amp; Cloud</b></td>
-    <td>
-      <code>GitHub Actions</code> &nbsp; <code>cPanel UAPI</code> &nbsp; <code>Linux VPS</code> &nbsp; <code>Git</code>
-    </td>
-  </tr>
-</table>
-
----
-
-### About Me &amp; Engineering Profile
+### About Me
 
 <table>
   <tr>
     <td width="100%" valign="top">
       <p>
-        🔵 <code>ABOUT ME: Full-Stack Web Designer &amp; Systems Engineer</code> &nbsp;
-        🟢 <code>SPECIALTY: Multi-Tenant SaaS &amp; Desktop Automation</code> &nbsp;
-        🟣 <code>COLLABORATION: US &amp; Global Async-Ready</code>
+        🔵 <code>ROLE: Full-Stack Web Developer &amp; CI/CD Engineer</code> &nbsp;
+        🟢 <code>LIFECYCLE: Frontend • Backend • Database • Deployment</code> &nbsp;
+        🟣 <code>MINDSET: Practical Engineering + Reliable Delivery</code>
       </p>
       <p>
-        Hi, I'm <b>Piash Biswas</b> — a <b>Full-Stack Web Designer, Web Developer, and Desktop Systems Engineer</b> building fast, scalable, and visually refined digital products. I engineer complete end-to-end systems—from bright, user-friendly interfaces to multi-tenant backends and automated CI/CD deployment workflows.
+        I am a <b>Full-Stack Web Developer and CI/CD Engineer</b> focused on building modern web applications, scalable backend systems, database-driven solutions, and reliable software delivery workflows.
       </p>
+      <p>
+        I work across the development lifecycle — from frontend interfaces and backend architecture to database integration, server configuration, deployment automation, and production delivery. My approach combines practical software engineering with deployment-focused thinking, helping turn ideas into functional, maintainable, and production-ready solutions.
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Professional Expertise
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔵 01 • Frontend Engineering</h4>
+      <p>
+        Building modern, responsive, and interactive user interfaces with a focus on usability, performance, and maintainable code.
+      </p>
+      <p>
+        🟢 <b>Technologies:</b> <code>React.js</code> <code>Next.js</code> <code>JavaScript</code> <code>TypeScript</code> <code>HTML5</code> <code>CSS3</code> <code>Tailwind CSS</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🟢 02 • Backend &amp; API Development</h4>
+      <p>
+        Developing application logic, backend functionality, REST APIs, and integrations that connect frontend applications with data and services.
+      </p>
+      <p>
+        🔵 <b>Technologies:</b> <code>PHP</code> <code>Laravel</code> <code>REST APIs</code> <code>MySQL</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🟣 03 • Database Architecture</h4>
+      <p>
+        Designing and integrating databases to support application functionality, structured data management, and reliable data operations.
+      </p>
+      <p>
+        🟠 <b>Technologies:</b> <code>MySQL</code> <code>SQLite</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🟠 04 • DevOps &amp; CI/CD Engineering</h4>
+      <p>
+        Working on deployment workflows, hosting environments, automation, and software delivery processes to make releases more consistent and manageable.
+      </p>
+      <p>
+        🔴 <b>Technologies &amp; Tools:</b> <code>Docker</code> <code>Git</code> <code>GitHub</code> <code>GitHub Actions</code> <code>cPanel</code> <code>FTP</code> <code>SFTP</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🟡 05 • Desktop Software Engineering</h4>
+      <p>
+        Building desktop software that combines modern frontend interfaces with native system-level functionality. My flagship project, <b>Universal CI/CD Manager</b>, demonstrates my experience with <b>Rust, Tauri v2, React, TypeScript, SQLite</b>, secure credential management, and external API integrations.
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### What I Can Build
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔵 Web &amp; Application Solutions</h4>
       <ul>
-        <li>🔵 <b>Design + Engineering Synergy:</b> Clean, colorful, clutter-free interfaces built for speed and conversion.</li>
-        <li>🟢 <b>Production-Grade Architecture:</b> Multi-tenant isolation, SHA-256 delta sync, and OS-level credential protection.</li>
-        <li>🟠 <b>Structured Async Workflow:</b> Smooth collaboration with US and international clients using clear specs and visual previews.</li>
+        <li>🌐 <b>Modern Business and Corporate Websites</b></li>
+        <li>📱 <b>Responsive Web Applications</b></li>
+        <li>🛒 <b>E-commerce Websites and Online Stores</b></li>
+        <li>🗄️ <b>Database-Driven Applications</b></li>
+        <li>📊 <b>Admin Panels and Management Dashboards</b></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🟢 Backend, Automation &amp; Desktop</h4>
+      <ul>
+        <li>⚙️ <b>Custom Backend Systems</b></li>
+        <li>🔌 <b>REST API Integrations</b></li>
+        <li>🚀 <b>Automated CI/CD Deployment Workflows</b></li>
+        <li>☁️ <b>Hosting and Production Deployment Solutions</b></li>
+        <li>🖥️ <b>Custom Windows Desktop Software</b></li>
       </ul>
     </td>
   </tr>
@@ -150,34 +121,103 @@
 
 ---
 
-### Engineering &amp; Product Guidance for Clients &amp; Founders
+### Featured Engineering Project
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h4>🔵 <code>FEATURED PROJECT</code> • Universal CI/CD Manager</h4>
+      <p>
+        <b>A Fully Functional Windows Desktop CI/CD Platform</b><br/>
+        Universal CI/CD Manager is a desktop engineering platform I architected and developed to simplify multi-client website deployment, release management, visual quality checks, and secure hosting operations.
+      </p>
+      <p>
+        🟣 <b>My Contribution:</b> Architecture, application development, desktop engine, frontend interface, deployment workflows, and security integrations.<br/>
+        🟠 <b>Note:</b> The core application engine is proprietary. A public architecture and project showcase is available on <a href="https://github.com/piash243/universal-cicd-manager-showcase">GitHub</a>.
+      </p>
+    </td>
+    <td width="42%" valign="top">
+      <h4>🟢 <code>CORE ENGINEERING HIGHLIGHTS</code></h4>
+      <ul>
+        <li>🦀 <b>Rust &amp; Tauri v2</b> desktop engine</li>
+        <li>⚛️ <b>React 19 &amp; TypeScript</b> frontend</li>
+        <li>⚡ <b>SHA-256</b> incremental delta deployment</li>
+        <li>🔍 <b>Before-and-after</b> visual QA</li>
+        <li>🛡️ <b>Multi-tenant</b> project isolation</li>
+        <li>🔐 Secure credential storage using <b>Windows Credential Manager</b> and <b>DPAPI</b></li>
+        <li>💾 <b>SQLite-based</b> local project and deployment history</li>
+        <li>🔗 <b>GitHub and Google Drive</b> API integrations</li>
+        <li>⏪ <b>Production release and rollback</b> workflows</li>
+        <li>🌐 <b>cPanel, FTP, SFTP, and VPS</b> deployment support</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### How Clients Come to Me &amp; How I Help Them
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔴 TIP 01 • Never Deploy Blindly to Production</h4>
-      <p>
-        <b>Always Verify on a Staging Preview First:</b> Even a small CSS or API change can break mobile checkout flows. Always check <code>Before vs. After</code> staging previews and keep instant rollback snapshots ready.
-      </p>
+      <h4>🔵 How Clients Come to Me</h4>
+      <ul>
+        <li>💡 <b>New Product &amp; Website Ideas:</b> Founders and businesses needing a clean, modern website, web app, online store, or dashboard built from scratch.</li>
+        <li>🔧 <b>Existing System Upgrades &amp; Fixes:</b> Teams looking to add features, build REST APIs, structure databases, or clean up frontend/backend code.</li>
+        <li>🚀 <b>Slow or Risky Deployments:</b> Clients struggling with manual uploads, inconsistent releases, or hosting/server setup across cPanel, VPS, or Git workflows.</li>
+        <li>🖥️ <b>Custom Desktop &amp; Workflow Tools:</b> Businesses wanting tailored desktop utilities or automated delivery workflows to save time.</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>🔵 TIP 02 • Isolate Multi-Client &amp; Multi-Domain Apps</h4>
+      <h4>🟢 How I Help Clients Succeed</h4>
+      <ul>
+        <li>🧭 <b>Clear Technical Direction:</b> I turn rough ideas or messy requirements into practical architecture and suitable technology choices.</li>
+        <li>⚡ <b>Consistent &amp; Safer Releases:</b> With structured code, testing, and CI/CD deployment thinking, updates go out smoothly with less risk.</li>
+        <li>📈 <b>Maintainable Long-Term Value:</b> Clean frontend interfaces, reliable databases, and well-organized backend logic make future scaling easier.</li>
+        <li>🤝 <b>Dependable Remote Partnership:</b> Clear communication, steady progress, and production-focused execution for businesses, startups, and international clients.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### My Development Approach
+
+<table>
+  <tr>
+    <td width="100%" align="center">
       <p>
-        <b>Protect Shared Hosting Roots:</b> When running multiple landing pages or SaaS tenants on one server, strict directory isolation and fail-closed <code>.htaccess</code> rules stop one site from overwriting another.
+        🔵 <code>1. Understand</code> &nbsp;➡️&nbsp;
+        🟢 <code>2. Plan</code> &nbsp;➡️&nbsp;
+        🟣 <code>3. Architect</code> &nbsp;➡️&nbsp;
+        🟠 <code>4. Develop</code> &nbsp;➡️&nbsp;
+        🟡 <code>5. Test</code> &nbsp;➡️&nbsp;
+        🔴 <code>6. Deploy</code>
+      </p>
+      <p>
+        I focus on understanding project requirements, choosing suitable technologies, building maintainable solutions, testing functionality, and delivering reliable production deployments.
       </p>
     </td>
   </tr>
+</table>
+
+---
+
+### Let's Work Together
+
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🟢 TIP 03 • Design for Clarity &amp; Conversion Speed</h4>
+    <td width="100%" valign="top">
+      <h4>🟣 Have a website, web application, backend system, or deployment automation project in mind?</h4>
       <p>
-        <b>Clean UI Beats Visual Clutter:</b> US users decide whether to trust a site within seconds. Bright, well-spaced layouts and fast page transitions outperform heavy, cluttered templates.
+        I am open to working with <b>businesses, startups, and international clients</b> on practical software development and engineering projects.
       </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🟣 TIP 04 • Zero Plaintext Secrets in Codebases</h4>
       <p>
-        <b>Lock API Keys &amp; Hosting Credentials Properly:</b> Never leave raw passwords or tokens in shared folders. Use OS-level vaults and scoped permissions from day one.
+        🔵 <code>READY FOR NEW PROJECTS</code> &nbsp;
+        🟢 <code>WEB • BACKEND • DESKTOP • CI/CD</code> &nbsp;
+        🟠 <code>US &amp; INTERNATIONAL CLIENTS</code>
       </p>
     </td>
   </tr>
